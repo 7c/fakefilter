@@ -373,9 +373,6 @@ Per Provider Success Rate per Day - A lower Success rate might mean different th
 ### tempail.com
 ![Success Rate for tempail.com](https://fakefilter.net/public/img/dynamic/success-rate-218430e2da46eacc651e24b93022cb93.png)
 
-### tempdukviet.click
-![Success Rate for tempdukviet.click](https://fakefilter.net/public/img/dynamic/success-rate-e0785da7f8e2e7d7a5b21a122da8f105.png)
-
 ### tempinbox.xyz
 ![Success Rate for tempinbox.xyz](https://fakefilter.net/public/img/dynamic/success-rate-db735acaafa348365fab47ca57bd98e9.png)
 
